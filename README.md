@@ -1,81 +1,53 @@
-<div align="center">
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm NIRAJ</h1>
 
-<img src="assets/readme-orbit.gif" alt="A glowing 3D cube rotating in a neon orbit" width="100%" />
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
-# Niraj Bhayera
+## 📌 About Me
+- 💡 <em><em>✏️ A sentence about you and what you do.</em></em>
 
-### Full-Stack Developer · Backend & AI Systems
+## 📊 GitHub Stats & Trophies
+<p align="center">
+  <!-- <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=nirajbhayera4"><img src="https://www.gitskins.com/api/section/stats?username=nirajbhayera4&theme=github-dark&mode=dark" alt="nirajbhayera4's GitHub Stats" width="49%" /></a> -->
+  <img src="https://streak-stats.demolab.com/?user=nirajbhayera4&theme=nightowl&hide_border=true&cache_seconds=86400" alt="nirajbhayera4's GitHub Streak"  />
+</p>
 
-Building fast web applications, developer tools, and practical AI experiences.
+<!-- <p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=nirajbhayera4&theme=github-dark&mode=dark" alt="Top Languages" />
+</p> -->
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=nirajbhayera4&theme=github-dark&mode=dark" alt="NIRAJ's GitHub Trophies" />
+</p>
+<p align="center">
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=nirajbhayera4&theme=github-dark&mode=dark" alt="nirajbhayera4's Activity Graph" />
+</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=2600&pause=700&color=67E8F9&center=true&vCenter=true&width=650&lines=Designing+systems+that+scale;Turning+codebases+into+searchable+knowledge;Shipping+full-stack+products+end+to+end" alt="Animated developer tagline" />
+## 🛠️ Languages & Tools
 
-</div>
+> ## Programming Languages
+<p align="center">  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> </p>
 
----
+> ## Frontend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
 
-## Selected projects
+> ## Backend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
 
-### ⚡ Smart URL Shortener <sub>· 2026</sub>
+> ## Database
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
 
-**React · Node.js · Express · MySQL · Redis · Distributed Systems**
+> ## DevOps & Cloud
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
 
-A full-stack link shortener built for high throughput, fast lookups, and useful link analytics.
+> ## Tools
+<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> </p>
 
-- Generates unique six-character links; load testing measured **~19,800 requests/sec at 50 concurrent connections**.
-- Uses Redis read-through caching with a one-hour TTL and MySQL fallback, reducing lookup latency from **~9 ms to ~2 ms** and improving measured throughput by **~3.8×**.
-- Validates HTTP/HTTPS URLs server-side, limits link creation to 10 requests per IP per 15 minutes, and tracks total, recent, and seven-day clicks.
-- Includes automated URL validation tests with Node’s built-in test runner and GitHub Actions CI for tests and frontend builds.
-
-`GitHub ↗` *(repository link not provided)*
-
----
-
-### 🧠 Nexora — AI Software Engineering Copilot <sub>· Ongoing · 2026</sub>
-
-**Python · FastAPI · GitHub REST API · ChromaDB · RAG · Ollama · Qwen 2.5 Coder**
-
-A full-stack copilot that indexes public GitHub repositories and helps developers understand and review their code.
-
-- Connects a React/Vite frontend to a FastAPI backend for public repository workflows.
-- Indexes repository code in ChromaDB and answers retrieval-based questions using Ollama and Qwen 2.5 Coder.
-- Combines Tree-sitter, Ruff, Pylint, Bandit, and Semgrep checks with optional AI explanations and fix suggestions.
-- Runs locally with Docker Compose, source mounts, live reload, and host Ollama connectivity.
-
-`GitHub ↗` *(repository link not provided)*
-
----
-
-### 🎨 Imagify — Text-to-Image SaaS <sub>· 2026</sub>
-
-**React · Vite · Tailwind CSS · Node.js · Express · MongoDB · JWT · Clipdrop API**
-
-A full-stack web application that turns text prompts into AI-generated images.
-
-- Integrates the Clipdrop API with a React frontend and Express/MongoDB backend.
-- Supports user registration and login with JWT authentication and hashed passwords.
-- Provides a responsive interface built with React, Vite, Tailwind CSS, and React Router.
-
-`GitHub ↗` *(repository link not provided)*
-
----
-
-## Toolkit
+## 🔗 Connect with Me
+<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=jyotirmaybiswas.workspace@gmail.com&amp;su=Connecting%20with%20NIRAJ" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
 
 <div align="center">
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
+  <!---->
 </div>
 
-<div align="center">
+<p align="center"><sub>NIRAJ</sub></p>
 
-*Thanks for stopping by — explore the projects above to see what I’m building.*
-
-</div>
+<p align="center"><sub>NIRAJ  · <a href="https://www.gitskins.com/readme-generator?template=community-data-science-5h56">Data Science</a> template by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=nirajbhayera4">GitSkins</a></sub></p>
