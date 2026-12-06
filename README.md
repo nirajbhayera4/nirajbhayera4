@@ -3,7 +3,7 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 <em><em>✏️ A sentence about you and what you do.</em></em>
+- 💡 <em><em>✏️ Hey everyone! My name is NIRAJ BHAYERA. I am pursuing my BTECH CSE from GRAPHIC ERA HILL UNIVERSITY BHIMTAL and currently moving towards 8th semester.I work with MERN STACK and python environments, backend etc.I contribute in open source projects through GSSOC & NSSOC.I am adaptable, workholic and always curious to learn new technology.Thank you.</em></em>
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
